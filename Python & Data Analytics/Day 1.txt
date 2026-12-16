@@ -29,18 +29,6 @@ Topics Covered:
 		3)spaces are not allowed in between
 		4)python keywords cannot be used as variables
 
-	
-
-
-
-
-
-
-
-
-
-
-
 		
 
 
