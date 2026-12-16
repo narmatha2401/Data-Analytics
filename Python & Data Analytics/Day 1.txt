@@ -1,0 +1,30 @@
+                          Python & Data Analytics 
+
+
+Day-1:Introduction
+Date:15/12/2026
+Topics Covered:
+       * Data Analytics:Data Visualization,Data Analysis,Advantages,
+			 Core Concepts,Internship Workflow. 
+       * Python Basics:Input and Output Functions,Variables and Values,Variable Rules.
+
+
+1)Data Analytics: Process of collecting and analyzing data to find useful information and make decisions.
+	* Data Visualization: Representing data using charts and graphs. 
+	* Data Analysis: Studying data to understand it.
+	* Advantages: Helps in better decision making and identifying trends.  
+	
+
+2)Python Basics:Pyhton is high level programming language and user friendly.
+	* I/P & O/P Functions: input() - to receive user input and print() - to display output
+				EX: a=input("Enter mark:")
+				    print(a)
+
+	* Variables & values: Variable - used to store data  and  Value - data assigned to variable
+				EX: name = abc (name - variable & abc - value)
+
+	* Variable Rules: 
+		1)must start with an alphabet,underscore or alphanumeric.
+		2)cannot start with numbers
+		3)spaces are not allowed in between
+		4)python keywords cannot be used as variables
